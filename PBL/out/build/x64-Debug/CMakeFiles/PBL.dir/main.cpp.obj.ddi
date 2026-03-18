@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\PBL.dir\\main.cpp.obj",
+            "outputs": [
+                "C:\\Users\\harsh\\OneDrive\\Documents\\C++proj\\PBL\\out\\build\\x64-Debug\\vc140.pdb",
+                "CMakeFiles\\PBL.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
